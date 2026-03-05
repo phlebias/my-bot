@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  openclaw-clone:
+    build: .
+    container_name: openclaw-clone
+    restart: always # Keep it running 24/7
+    env_file:
+      - .env
+    volumes:
+      - ./fixed_investments.json:/app/fixed_investments.json

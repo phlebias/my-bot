@@ -1,0 +1,25 @@
+{
+    "last_updated": "2026-02-24",
+    "investments": [
+        {
+            "name": "Plum",
+            "value_gbp": 21413
+        },
+        {
+            "name": "Tembo",
+            "value_gbp": 20327
+        },
+        {
+            "name": "Cash in safe",
+            "value_gbp": 1300
+        },
+        {
+            "name": "NS&I savings",
+            "value_gbp": 49028
+        },
+        {
+            "name": "Bank of Scotland",
+            "value_gbp": 7700
+        }
+    ]
+}
